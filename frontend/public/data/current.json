@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T15:27:07+00:00",
-  "week": 49,
+  "generated_at": "2026-12-07T15:19:30+00:00",
+  "week": 50,
   "region": "Hamburg",
   "blooming": [],
   "harvesting": [
@@ -34,33 +34,6 @@
       "image_credit": "Rasbak / Wikimedia Commons / CC BY-SA 3.0"
     },
     {
-      "name_de": "Kürbis",
-      "months": [
-        9,
-        10,
-        11
-      ],
-      "note": "Freiland; danach Lager.",
-      "source": "Saisonkalender",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Icones_plantarum_medico-oeconomico-technologicarum_cum_earum_fructus_ususque_descriptione_%3D_%28Tab._148%29_%288096991138%29.jpg/960px-Icones_plantarum_medico-oeconomico-technologicarum_cum_earum_fructus_ususque_descriptione_%3D_%28Tab._148%29_%288096991138%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "image_credit": "Albrecht, Ignatz.; Ederschen, Joseph.; Kendl, Joseph Lorenz.; Schalbaecher, Jos.; Vietz, Ferdinand Bernhard / Wikimedia Commons / Public domain"
-    },
-    {
-      "name_de": "Möhren",
-      "months": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "note": "Freiland; ab Herbst auch aus Lager.",
-      "source": "Saisonkalender",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Carrots.JPG/960px-Carrots.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "image_credit": "Kander / Wikimedia Commons / Public domain"
-    },
-    {
       "name_de": "Porree",
       "months": [
         6,
@@ -88,20 +61,6 @@
       "source": "Saisonkalender",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Branche_de_choux_de_Bruxelles.jpg/960px-Branche_de_choux_de_Bruxelles.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "image_credit": "Popolon / Wikimedia Commons / CC BY-SA 3.0"
-    },
-    {
-      "name_de": "Weißkohl",
-      "months": [
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "note": "Freiland; gut lagerfähig.",
-      "source": "Saisonkalender",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Cabbage.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "image_credit": "Bill Tarpenning / Wikimedia Commons / Public domain"
     }
   ]
 }
